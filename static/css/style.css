@@ -1,0 +1,276 @@
+:root {
+    --paper-note: #F4F1EA;
+    --ink-blue: #0E2A5C;
+    --pencil-grey: #333333;
+    --alert-red: #D12828;
+    --highlight-yellow: #FFFFA5;
+    --ballpoint-blue: #0000FF;
+    --font-hand: 'Patrick Hand', cursive;
+}
+
+body {
+    background-color: var(--paper-note);
+    color: var(--ink-blue);
+    font-family: var(--font-hand);
+    background-image: linear-gradient(#ccc 1px, transparent 1px);
+    background-size: 100% 1.5em; /* Lined notebook effect */
+    line-height: 1.5em;
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: var(--ink-blue);
+}
+
+h1 { font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -1px; }
+h2 { font-size: 2.25rem; }
+h4 { font-size: 1.5rem; }
+h5 { font-size: 1.25rem; }
+
+/* Navbar */
+.navbar {
+    background-color: transparent;
+    border-bottom: 2px dashed var(--pencil-grey);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--ink-blue) !important;
+    font-size: 1.8rem;
+}
+
+/* Primary Button Custom (Index) */
+.btn-primary-custom {
+    background-color: var(--alert-red);
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    font-family: var(--font-hand);
+    font-size: 1.2rem;
+    transition: all 0.2s ease-out;
+    box-shadow: 2px 4px 0 rgba(0,0,0,0.1);
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary-custom:hover {
+    background-color: #b02020; 
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 2px 6px 4px rgba(0,0,0,0.15);
+}
+
+.btn-primary-custom:active {
+    transform: translateY(1px);
+    box-shadow: 1px 2px 0 rgba(0,0,0,0.1);
+}
+
+/* Base Sketch Card */
+.sketch-card {
+    background-color: #faf9f5;
+    border: 1.5px solid var(--pencil-grey);
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px; /* Organic hand-drawn shape */
+    padding: 2rem;
+    box-shadow: 3px 3px 0 var(--pencil-grey);
+    height: 100%;
+    transition: all 0.2s ease-out;
+}
+
+.sketch-card:hover {
+    transform: rotate(-1deg) scale(1.02);
+}
+
+/* Hero Section */
+.hero-section {
+    padding: clamp(4rem, 8vw, 8rem) 0;
+    position: relative;
+}
+
+.highlight {
+    background-color: var(--highlight-yellow);
+    padding: 0 0.5rem;
+    transform: skew(-10deg);
+    display: inline-block;
+}
+
+.doodle-arrow {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    stroke: var(--alert-red);
+    stroke-width: 2;
+    fill: none;
+    transform: rotate(15deg);
+}
+
+/* Forms container */
+.form-container {
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+}
+
+.question-card {
+    background-color: #faf9f5;
+    border: 1px solid var(--pencil-grey);
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 2px 2px 0 var(--pencil-grey);
+    position: relative;
+}
+
+.question-card::before {
+    content: '';
+    position: absolute;
+    left: -15px;
+    top: 20px;
+    width: 30px;
+    height: 10px;
+    background-color: rgba(255,255,255,0.8);
+    border: 1px solid var(--pencil-grey);
+    border-radius: 2px;
+    box-shadow: 1px 1px 0 rgba(0,0,0,0.1);
+    transform: rotate(-5deg);
+    z-index: 10;
+} /* tape effect */
+
+.form-select {
+    font-family: var(--font-hand);
+    font-size: 1.1rem;
+    border: 1px solid var(--pencil-grey);
+    border-radius: 0.5rem;
+    background-color: transparent;
+    color: var(--ink-blue);
+    box-shadow: none;
+}
+
+.form-select:focus {
+    outline: none;
+    box-shadow: 2px 2px 0 var(--alert-red);
+    border-color: var(--alert-red);
+}
+
+.btn-submit {
+    background-color: var(--alert-red);
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    font-size: 1.25rem;
+    width: 100%;
+    transition: all 0.2s ease-out;
+    box-shadow: 3px 4px 0 rgba(0,0,0,0.15);
+    margin-top: 1rem;
+}
+
+.btn-submit:hover {
+    background-color: #b02020;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 3px 6px 4px rgba(0,0,0,0.2);
+}
+
+.btn-submit:active {
+    transform: translateY(1px);
+    box-shadow: 1px 2px 0 rgba(0,0,0,0.1);
+}
+
+/* Result Container */
+.result-container {
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+}
+
+.paper-card {
+    background-color: #faf9f5;
+    border: 1.5px solid var(--pencil-grey);
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+    padding: 3rem;
+    box-shadow: 4px 4px 0 var(--pencil-grey);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Coffee ring stain effect */
+.paper-card::after {
+    content: '';
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 8px solid rgba(139, 69, 19, 0.15); /* brown transparent */
+    pointer-events: none;
+    clip-path: polygon(0 0, 100% 0, 100% 80%, 80% 100%, 0 100%);
+}
+
+.diagnosis-Ringan { color: #27ae60; }
+.diagnosis-Sedang { color: #d35400; }
+.diagnosis-Berat { color: var(--alert-red); }
+.diagnosis-Tidak { color: var(--pencil-grey); }
+
+.percentage-badge {
+    display: inline-block;
+    background-color: var(--highlight-yellow);
+    color: var(--ink-blue);
+    padding: 0.2rem 1rem;
+    transform: skew(-5deg) rotate(-2deg);
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: 1px dashed var(--ink-blue);
+    margin: 1.5rem 0;
+}
+
+.recommendation-box {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-left: 4px solid var(--alert-red);
+    background-color: rgba(255,255,165,0.2); /* faint yellow */
+}
+
+/* Button variants for results */
+.btn-custom {
+    border: 1.5px solid var(--pencil-grey);
+    border-radius: 0.5rem;
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease-out;
+    font-family: var(--font-hand);
+    font-size: 1.1rem;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-primary-action {
+    background-color: var(--alert-red);
+    color: white;
+    border-color: var(--alert-red);
+    box-shadow: 2px 3px 0 rgba(0,0,0,0.1);
+}
+
+.btn-primary-action:hover {
+    background-color: #b02020;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 2px 5px 4px rgba(0,0,0,0.15);
+}
+
+.btn-secondary-action {
+    background-color: transparent;
+    color: var(--ink-blue);
+}
+
+.btn-secondary-action:hover {
+    background-color: rgba(0,0,0,0.05);
+    transform: translateY(-2px);
+}
